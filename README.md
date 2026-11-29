@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,20&height=220&section=header&text=Shivanshu%20Sharma&fontSize=64&fontColor=FFFFFF&desc=IT%20Support%20%7C%20Service%20Desk%20Analyst%20%7C%20Junior%20Cloud&descSize=20&descAlignY=62" width="100%" alt="Shivanshu Sharma — IT Support | Service Desk Analyst | Junior Cloud" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,20&height=220&section=header&text=Shivanshu%20Sharma&fontSize=64&fontColor=FFFFFF&desc=IT%20Support%20%7C%20Service%20Desk%20Analyst&descSize=20&descAlignY=62" width="100%" alt="Shivanshu Sharma — IT Support | Service Desk Analyst" />
 
 # Hi, I'm Shivanshu "Shiv" Sharma
 
-**IT Support | Service Desk Analyst | Junior Cloud — Ontario, Canada**
+**IT Support | Service Desk Analyst — Ontario, Canada**
 
 <p>
   <img src="https://img.shields.io/badge/Microsoft%20AZ--900-Completed-B91C1C?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft AZ-900 — Completed" />
@@ -20,7 +20,7 @@ I am an IT Support and Service Desk Analyst based in Ontario, Canada. I complete
 
 For my co-op, I worked as a Tier 1 Service Desk Analyst at Royal Victoria Regional Health Centre (RVH) from January to April 2026, handling about 10 to 12 tickets a day — password resets, Microsoft 365 issues, and account access problems. Before that, I spent two years (May 2022 – May 2024) as a Cable Service & Installation Technician at Intek Communications, working on Rogers services in homes and businesses.
 
-I am currently looking for IT support, service desk, and junior cloud roles in Ontario, and I am open to relocating anywhere in Canada.
+I am currently looking for IT support and service desk roles in Ontario, and I am open to relocating anywhere in Canada.
 
 ## What I Do
 
