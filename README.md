@@ -20,7 +20,7 @@ I am an IT Support and Service Desk Analyst based in Ontario, Canada. I complete
 
 For my co-op, I worked as a Tier 1 Service Desk Analyst at Royal Victoria Regional Health Centre (RVH) from January to April 2026, handling about 10 to 12 tickets a day — password resets, Microsoft 365 issues, and account access problems. Before that, I spent two years (May 2022 – May 2024) as a Cable Service & Installation Technician at Intek Communications, working on Rogers services in homes and businesses.
 
-I am currently looking for IT support, service desk, and junior cloud roles in Ontario, and I am open to relocating anywhere in Canada.
+I start as an IT Support Analyst at Novamodus in Mississauga on November 30, 2026. My focus is IT support, service desk, networking, and junior cloud work.
 
 ## What I Do
 
@@ -64,6 +64,7 @@ I am currently looking for IT support, service desk, and junior cloud roles in O
 - [Wireless-Networking](https://github.com/shivanshu1810/Wireless-Networking) — Wireless network design using UniFi Design Center
 - [homelab-file-server](https://github.com/shivanshu1810/homelab-file-server) — Windows File Server homelab: SMB shares, NTFS permissions, and quotas
 - [helpdesk-ticket-dashboard](https://github.com/shivanshu1810/helpdesk-ticket-dashboard) — Beginner helpdesk ticket dashboard built with Python
+- [service-desk-daily-tickets-simulator](https://github.com/shivanshu1810/service-desk-daily-tickets-simulator) — Daily service desk ticket practice: triage, troubleshooting, and ticket documentation
 
 ## Contact
 
